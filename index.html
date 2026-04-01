@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+    <div class="app-box">
+      <div class="controls">
+        <div class="input-group">
+          <label for="height">Height:</label>
+          <input type="number" id="height" min="1" max="50" value="12" >
+        </div>
+
+        <div class="input-group">
+          <label for="width">Width:</label>
+          <input type="number" id="width" min="1" max="50" value="16" >
+        </div>
+
+        <div class="input-group color-group">
+          <label for="colorPicker">Color:</label>
+          <input type="color" id="colorPicker" value="#d8a24a" >
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="createBtn" class="yellow-btn">Create Grid</button>
+        <button id="saveBtn">Save Images</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+
+      <div class="grid-wrapper">
+        <div id="grid"></div>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
